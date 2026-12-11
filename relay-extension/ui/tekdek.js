@@ -48,6 +48,7 @@
   // on the view switch.
   function mount(root, hooks) {
     const api = hooks.apiBase || "/ext/tekdek/api";
+    root.classList.add("tk-workspace");
     root.innerHTML = SKELETON;
     root.tabIndex = -1;
     // The layout follows the workspace's width, not the window's: the session rail beside it may be open or not.
