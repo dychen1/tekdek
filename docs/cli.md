@@ -33,6 +33,7 @@ tekdek diff agent-contract
 
 tekdek serve [--store <directory>] [--port <n>] [--flow <name> | --diff <name>] [--open] [--no-index]
 tekdek doctor [<root>] [--config <path>] [--json]
+tekdek relay-ext serve | cli <attach|freeze|index|list> ... | install [--relay <relay-bin>]
 tekdek help
 tekdek version
 ```

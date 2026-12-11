@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "name": "tekdek",
+  "version": "0.3.0",
+  "title": "Changes",
+  "view": "changes",
+  "description": "Explore system diffs, Lift Deck flows, and per-agent code diffs",
+  "capabilities": ["session_edits"],
+  "ui": {
+    "styles": ["ui/tekdek.css"],
+    "scripts": ["ui/tekdek.js"]
+  },
+  "routes": ["/changes", "/change", "/system"],
+  "backend": {
+    "command": "tekdek",
+    "args": ["relay-ext", "serve"]
+  },
+  "cli": {
+    "command": "tekdek",
+    "args": ["relay-ext", "cli"]
+  }
+}

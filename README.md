@@ -75,6 +75,7 @@ Every command uses the nearest `.tekdek` folder from the working directory. The 
 | [Lift Deck](docs/lift-deck.md) | The parts of the viewer, the keys, the URL, and what `tekdek serve` reads. |
 | [Analysis](docs/analysis.md) | What `tekdek index` records for each language, and how semantic edges come from the language servers. |
 | [CLI Reference](docs/cli.md) | Every command, the exit codes, and the configuration file. |
+| [Relay Extension](docs/relay-extension.md) | Install tekdek into Relay, the worker protocol, and the `relay tekdek` commands. |
 | [Development](docs/development.md) | The project structure, the checks, and the release steps. |
 
 ## Development

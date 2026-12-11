@@ -18,7 +18,7 @@
 |-- src/
 |   |-- main.rs                # Binary entry
 |   |-- lib.rs                 # Library modules
-|   |-- cli/                   # Command routing and the index, graph, flow, diff, serve, and doctor commands
+|   |-- cli/                   # Command routing and the index, graph, flow, diff, serve, doctor, and relay-ext commands
 |   |-- analysis/              # Indexer: pipeline, semantic resolver, preflight, program lookup, configuration, sources
 |   |   |-- fact/              # Syntax and semantic fact models
 |   |   |-- graph/             # Graph models and construction
@@ -28,6 +28,7 @@
 |   |-- flow/                  # Frozen flows: models, import, verify, lineage, rules
 |   |   `-- schema/            # Agent output and flow artifact JSON Schemas
 |   |-- diff/                  # PR diffs: base worktree, pairs and notes, line diff, freeze, verify
+|   |-- relay_ext/             # Relay extension: worker protocol, change views, attachments, relay tekdek commands
 |   |-- catalog.rs             # Catalog of graphs, flows, and diffs for the viewer
 |   |-- query.rs               # Graph search and node neighbors for agents
 |   |-- semantic.rs            # Semantic edges on demand; semantic/daemon.rs keeps the servers warm
@@ -41,6 +42,7 @@
 |   |-- styles/deck.css        # Tokens and styles
 |   |-- fonts/                 # JetBrains Mono latin subset (SIL OFL 1.1)
 |   `-- tests/                 # Viewer tests
+|-- relay-extension/           # Relay extension bundle: manifest.json and the Changes view (ui/)
 |-- demo/                      # Demo store: this repository's graph and one flow
 |-- docs/                      # Documentation pages, and the demo video in assets/
 |-- .claude-plugin/            # Plugin marketplace for Claude Code and Codex

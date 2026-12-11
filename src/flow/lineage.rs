@@ -22,10 +22,10 @@ use serde::{Deserialize, Serialize};
 use super::models::{FLOW_ARTIFACT_SCHEMA_VERSION, FlowArtifact, FlowId, Sha256Digest};
 use crate::store::{read_bytes, reject_symlink, write_bytes};
 
-/// Names the current generation of one flow.
+/// Names the current generation of one flow: the `current.json` document.
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase", deny_unknown_fields)]
-struct CurrentPointer {
+pub struct CurrentPointer {
     pub generation_digest: Sha256Digest,
     pub ordinal: u32,
 }

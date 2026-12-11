@@ -18,6 +18,8 @@ mod doctor;
 mod flow;
 mod graph;
 mod index;
+#[cfg(unix)]
+mod relay_ext;
 mod serve;
 
 use std::{
@@ -42,6 +44,8 @@ const SUMMARY: &str = "usage: tekdek <command>
   diff     Prepare, import, verify, show, and list PR diffs.
   serve    Serve the Lift Deck for a store.
   doctor   Check the language servers.
+  relay-ext
+           Run tekdek as a Relay extension (see docs/relay-extension.md).
   help     Print the usage of every command.
   version  Print the version.
 Exit codes: 0 success, 1 a check found a problem, 2 an error. With --json, the
@@ -85,6 +89,9 @@ pub fn run(arguments: Vec<String>, input: &mut impl Read) -> ExitCode {
             );
             ExitCode::SUCCESS
         }
+        // Run the Relay extension worker or its commands.
+        #[cfg(unix)]
+        Some("relay-ext") => relay_ext::run(&arguments, input),
         // Serve the semantic requests of one store; clients start it, so the summary does not list it.
         #[cfg(unix)]
         Some("daemon") => finish(daemon(arguments)),
